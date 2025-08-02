@@ -1,0 +1,15 @@
+{
+  "app": "deepseek",
+  "name": "R1 查询出差标准",
+  "steps": [
+    { "type": "launch_app", "app": "电投壹", "wait": 15 },
+    { "type": "hotkey", "keys": ["win", "up"], "wait": 2 },
+    { "type": "click", "image": "work_space.png", "wait": 2 },
+    { "type": "click", "image": "DeepSeek_intranet.png", "wait": 5 },
+    { "type": "click", "image": "new_chat.png",  "wait": 2 },
+    { "type": "click", "image": "input_box.png", "wait": 2 },
+    { "type": "input", "text": "集团总部出差标准是什么" },
+    { "type": "click", "image": "send_button.png", "wait": 60 },
+    { "type": "screenshot", "name": "R1问答后截图" }
+  ]
+}
